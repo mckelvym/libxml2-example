@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object_file>
+  <name>Default</name>
+  <object type="autonomous" shape="box">
+    <!-- type="autonomous" | "dynamic" | "static" -->
+    <!-- shape="box" | "sphere" | "cylinder" | "wheel" -->
+    <start_position>
+      <segment>1</segment>
+      <lane>1</lane>
+      <waypoint>1</waypoint>
+    </start_position>
+    <position_offset>
+      <x>0</x>
+      <y>0</y>
+      <z>0</z>
+    </position_offset>
+    <orientation_offset>
+      <!-- offset in degrees -->
+      <x>0</x>
+      <y>0</y>
+      <z>0</z>
+    </orientation_offset>
+    <size>
+      <x>0</x>
+      <y>0</y>
+      <z>0</z>
+    </size>
+    <wheels type="1"><!-- skid=0, conventional=1 -->
+      <dimensions>
+	<radius>0.38</radius>
+	<width>0.20</width>
+      </dimensions>
+    </wheels>
+    <steering>
+      <throttle_rate>2</throttle_rate>
+      <lever_rate>0.5</lever_rate>
+    </steering>
+    <sensor conf="onboard/scan_gp_driver_0.conf" qid="0" description=""/>
+    <sensor conf="onboard/scan_gp_driver_2.conf" qid="0" description=""/>
+  </object>
+</object_file>
