@@ -12,6 +12,7 @@
 #include <libxml/parser.h>
 #include <libxml/tree.h>
 #include <libgen.h>
+#include <unistd.h>
 #include <fstream>
 #include <cstdio>
 #include <string>
