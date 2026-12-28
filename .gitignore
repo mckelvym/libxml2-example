@@ -1,0 +1,5 @@
+.DS_Store
+.idea
+*~
+*.o
+/xml_parser_example
